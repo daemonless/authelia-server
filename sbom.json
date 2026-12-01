@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:26:04Z",
+  "generated": "2026-12-01T09:01:15Z",
   "image": "authelia-server",
   "tags": {
     "latest": {
@@ -1552,9 +1552,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "4.39.28_1",
+      "app_version": "4.39.28_2",
       "arch": "amd64",
-      "generated": "2026-11-29T21:25:00Z",
+      "generated": "2026-12-01T09:00:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1801,7 +1801,7 @@
               "APACHE20"
             ],
             "name": "authelia",
-            "version": "4.39.28_1"
+            "version": "4.39.28_2"
           },
           {
             "licenses": [
@@ -1836,14 +1836,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.1"
+            "version": "0.1.3"
           }
         ],
         "go": [
