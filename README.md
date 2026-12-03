@@ -18,21 +18,8 @@ Authelia on FreeBSD.
 | **Source** | [https://github.com/authelia/authelia](https://github.com/authelia/authelia) |
 | **Website** | [https://authelia.com/](https://authelia.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
-## Parts
-
-| Service | Image | Role | |
-|---|---|---|---|
-| **authelia-server** | `ghcr.io/daemonless/authelia-server:latest` |  | [docs](https://github.com/daemonless/authelia-server) |
-| **redis** | `ghcr.io/daemonless/redis:latest` |  | [docs](https://github.com/daemonless/redis) |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -169,7 +156,22 @@ Save the files above, then run `appjail-director up`.
 > Exposing ports in AppJail means that your service can be reached from remote hosts. If that is not your intention, do not expose the ports and communicate with the service using the jail's IPv4 address or hostname assigned by the virtual network.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
+
+### Fjord
+
+Install and manage **Authelia** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install authelia-server
+```
 Open `http://<server>:9091` from another machine (the server's own browser can't use a published port).
+
+## Parts
+
+| Service | Image | Role | |
+|---|---|---|---|
+| **authelia-server** | `ghcr.io/daemonless/authelia-server:latest` |  | [docs](https://github.com/daemonless/authelia-server) |
+| **redis** | `ghcr.io/daemonless/redis:latest` |  | [docs](https://github.com/daemonless/redis) |
 
 ## Parameters
 
@@ -196,6 +198,13 @@ Open `http://<server>:9091` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `9091` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
