@@ -11,6 +11,9 @@ x-daemonless:
   user: "bsd"
   mlock: false
   community: "Discord:https://discord.gg/Kb9tkhecZT"
+  login:
+    user: "admin"
+    note: "Authelia logs the generated admin password once on first start (also saved in /config/admin-password.txt)."
   # authelia is the one people open; redis stays on the stack's private
   # network. AUTHELIA_SESSION_REDIS_HOST (fjord sets it; 127.0.0.1 on host
   # networking) overrides session.redis.host in configuration.yml.
