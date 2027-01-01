@@ -3,7 +3,7 @@ name: authelia
 x-daemonless:
   title: "Authelia"
   icon: ":simple-authelia:"
-  category: "Infrastructure"
+  category: "Security"
   description: "Authelia on FreeBSD."
   upstream_url: "https://github.com/authelia/authelia"
   web_url: "https://authelia.com/"
